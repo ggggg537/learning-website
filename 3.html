@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2f3;
+      padding: 30px;
+    }
+    .contact-box {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #2c3e50;
+      text-align: right;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      color: #3498db;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="contact-box">
+    <h1>تواصل معنا</h1>
+    <form onsubmit="sendMessage(event)">
+      <label for="name">الاسم</label>
+      <input type="text" id="name" required>
+      
+      <label for="email">البريد الإلكتروني</label>
+      <input type="email" id="email" required>
+      
+      <label for="message">رسالتك</label>
+      <textarea id="message" rows="5" required></textarea>
+      
+      <button type="submit">إرسال</button>
+    </form>
+    <p id="status"></p>
+    <a href="index.html">⬅ العودة للرئيسية</a>
+  </div>
+
+  <script>
+    function sendMessage(e) {
+      e.preventDefault();
+      document.getElementById("status").innerText = "✅ تم إرسال رسالتك بنجاح ";
+    }
+  </script>
+</body>
+</html>
